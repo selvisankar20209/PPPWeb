@@ -1,0 +1,304 @@
+.about-area {
+    padding: 80px 0;
+    background-color: #f9f9f1;
+}
+
+.sub-title {
+    color: #e60000;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.about-content h2 {
+    font-size: 32px;
+    margin: 20px 0;
+    line-height: 1.4;
+}
+
+.about-content p {
+    color: #555;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.skills {
+    margin-top: 30px;
+}
+
+.skill-item {
+    margin-bottom: 20px;
+}
+
+.skill-item h6 {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.skill-progress {
+    background: #ddd;
+    height: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progres {
+    height: 100%;
+    background: #e60000;
+    width: 0;
+    transition: width 1.5s ease-in-out;
+}
+
+.about-btn-box {
+    margin-top: 30px;
+}
+
+.default-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #e60000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.default-btn:hover {
+    background: #e43d1f;
+}
+
+.about-image {
+    position: relative;
+    text-align: center;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.years-design {
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #e60000;
+    color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 180px;
+    text-align: center;
+}
+
+.years-design h2 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.years-design h5 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.extra-content {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    background: #fff;
+    border-radius: 8px;
+}
+.about-image{
+    overflow:hidden;
+}
+/* ======================================
+   LARGE DESKTOP / PC (1400px and above)
+====================================== */
+@media only screen and (min-width: 1400px) {
+
+    .about-content h2 {
+        font-size: 42px;
+    }
+
+    .about-content p {
+        font-size: 18px;
+    }
+
+    .years-design {
+        width: 220px;
+        padding: 25px;
+    }
+
+    .years-design h2 {
+        font-size: 50px;
+    }
+}
+
+
+/* ======================================
+   LAPTOP (1024px - 1399px)
+====================================== */
+@media only screen and (max-width: 1399px) {
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+    .years-design {
+        width: 180px;
+    }
+}
+
+
+/* ======================================
+   NOTEBOOK / SMALL LAPTOP (768px - 1023px)
+====================================== */
+@media only screen and (max-width: 1023px) {
+
+    .about-area {
+        padding: 70px 0;
+    }
+
+    .about-content h2 {
+        font-size: 30px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+    }
+
+    .years-design {
+        width: 160px;
+        padding: 18px;
+    }
+
+    .years-design h2 {
+        font-size: 34px;
+    }
+
+    .years-design h5 {
+        font-size: 14px;
+    }
+}
+
+
+/* ======================================
+   TABLET (576px - 767px)
+====================================== */
+@media only screen and (max-width: 767px) {
+
+    .about-area {
+        padding: 60px 0;
+    }
+
+    .about-content {
+        margin-bottom: 40px;
+        text-align: center;
+    }
+
+    .about-content h2 {
+        font-size: 26px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+    }
+
+    .skill-item h6 {
+        font-size: 14px;
+    }
+
+    .default-btn {
+        padding: 10px 22px;
+        font-size: 14px;
+    }
+
+    .years-design {
+        position: relative;
+        bottom: 0;
+        left: 0;
+        transform: none;
+        margin: 20px auto 0;
+        width: 150px;
+    }
+
+    .years-design h2 {
+        font-size: 30px;
+    }
+}
+
+
+/* ======================================
+   MOBILE DEVICES (575px and below)
+====================================== */
+@media only screen and (max-width: 575px) {
+
+    .about-area {
+        padding: 50px 15px;
+    }
+
+    .sub-title {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    .about-content h2 {
+        font-size: 22px;
+        line-height: 1.5;
+    }
+
+    .about-content p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .skills {
+        margin-top: 25px;
+    }
+
+    .skill-item {
+        margin-bottom: 18px;
+    }
+
+    .skill-item h6 {
+        font-size: 13px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .skill-progress {
+        height: 8px;
+    }
+
+    .default-btn {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .about-image img {
+        border-radius: 8px;
+    }
+
+    .years-design {
+        width: 140px;
+        padding: 15px;
+    }
+
+    .years-design h2 {
+        font-size: 26px;
+    }
+
+    .years-design h5 {
+        font-size: 13px;
+    }
+}

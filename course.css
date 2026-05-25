@@ -1,0 +1,242 @@
+.services-section{
+    padding:100px 0;
+    background:#f8f9fa;
+}
+
+.single-services-item{
+    background:#fff;
+    padding:35px 25px;
+    border-radius:12px;
+    text-align:center;
+    margin-bottom:30px;
+    transition:0.4s;
+    box-shadow:0 5px 25px rgba(0,0,0,0.08);
+    height:100%;
+}
+/* Services row spacing */
+
+.services-section .row{
+    row-gap:30px;
+}
+.single-services-item:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.services-icon{
+    width:80px;
+    height:80px;
+    background:#e60000;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:0 auto 20px;
+    border-radius:50%;
+    font-size:32px;
+}
+
+.single-services-item h3{
+    font-size:24px;
+    margin-bottom:15px;
+    color:#222;
+}
+
+.single-services-item p{
+    color:#666;
+    line-height:1.8;
+    font-size:15px;
+}
+
+.services-btn{
+    margin-top:20px;
+}
+
+.read-more{
+    text-decoration:none;
+    color:#ff5e14;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.read-more:hover{
+    color:#e04b0f;
+}
+
+/* =========================
+   LARGE DESKTOP
+========================= */
+
+@media(min-width:1400px){
+
+    .caption h1{
+        font-size:70px;
+    }
+
+    .caption p{
+        font-size:24px;
+    }
+
+    .single-services-item{
+        padding:40px 30px;
+    }
+}
+
+/* =========================
+   LAPTOP
+========================= */
+
+@media(max-width:1200px){
+
+    .caption h1{
+        font-size:50px;
+    }
+
+    .caption p{
+        font-size:18px;
+    }
+}
+
+/* =========================
+   TABLET / NOTEBOOK
+========================= */
+
+@media(max-width:992px){
+
+    .navbar-collapse{
+        background:#000;
+        padding:20px;
+        border-radius:10px;
+        margin-top:10px;
+    }
+
+    .nav-link{
+        margin:10px 0;
+    }
+
+    .btn-support{
+        display:block;
+        width:100%;
+        text-align:center;
+        margin-top:15px;
+    }
+
+    .header-image{
+        height:50vh;
+    }
+
+    .caption h1{
+        font-size:42px;
+    }
+
+    .caption p{
+        font-size:17px;
+    }
+
+    .services-section{
+        padding:80px 0;
+    }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:768px){
+
+    .header-image{
+        height:45vh;
+    }
+
+    .caption h1{
+        font-size:34px;
+    }
+
+    .caption p{
+        font-size:15px;
+    }
+
+    .single-services-item{
+        padding:30px 20px;
+    }
+
+    .services-icon{
+        width:70px;
+        height:70px;
+        font-size:28px;
+    }
+
+    .single-services-item h3{
+        font-size:22px;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:576px){
+
+    .navbar-brand img{
+        height:40px;
+    }
+
+    .header-image{
+        height:40vh;
+    }
+
+    .caption{
+        padding:15px;
+    }
+
+    .caption h1{
+        font-size:28px;
+    }
+
+    .caption p{
+        font-size:14px;
+        line-height:1.6;
+    }
+
+    .services-section{
+        padding:60px 15px;
+    }
+
+    .single-services-item{
+        padding:25px 18px;
+    }
+
+    .single-services-item h3{
+        font-size:20px;
+    }
+
+    .single-services-item p{
+        font-size:14px;
+    }
+
+    .services-icon{
+        width:65px;
+        height:65px;
+        font-size:25px;
+    }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media(max-width:400px){
+
+    .caption h1{
+        font-size:24px;
+    }
+
+    .caption p{
+        font-size:13px;
+    }
+
+    .btn-support{
+        font-size:14px;
+        padding:10px 15px;
+    }
+}

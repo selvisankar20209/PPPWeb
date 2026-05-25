@@ -1,0 +1,75 @@
+body {
+            font-family: Arial;
+            background: #f9f9f1;
+            margin: 0;
+            padding: 0;
+        }
+
+        .testimonial-section {
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .section-title h6 {
+            font-size: 16px;
+            margin: 0;
+        }
+
+        .section-title h2 {
+            font-size: 32px;
+            margin-bottom: 40px;
+            
+        }
+    
+
+        .testimonial-swiper {
+            padding: 20px 0;
+        }
+
+        .single-testimonial {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+        }
+
+        .single-testimonial video {
+            width: 100%;
+            max-height: 340px; /* adjust as needed */
+            border-radius: 10px;
+            object-fit: contain;
+        }
+
+        .single-testimonial h3 {
+            margin: 15px 0 5px;
+            font-size: 20px;
+        }
+
+        .single-testimonial span {
+            color: #ff5e14;
+            font-size: 16px;
+        }
+
+        .rating-box {
+            color: gold;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .single-testimonial video {
+                max-height: 220px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .single-testimonial video {
+                max-height: 180px;
+            }
+        }

@@ -1,0 +1,234 @@
+/* ================= FEATURE SECTION ================= */
+
+
+.feature-section{
+    padding:100px 0;
+    background:#f8f9fa;
+    
+    /*flex-direction: row;*/
+    
+}
+
+.feature-single-item{
+    text-align:center;
+    padding:30px 20px;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 5px 25px rgba(0,0,0,0.08);
+    margin-bottom:30px;
+    transition:all 0.4s ease;
+    overflow:hidden;
+    position:relative;
+    height:100%;
+    
+}
+
+
+
+
+.feature-single-item:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 35px rgba(0,0,0,0.15);
+}
+
+.feature-single-item img{
+    width:60px;
+    margin-bottom:20px;
+}
+
+.feature-single-item h3{
+    font-size:22px;
+    font-weight:600;
+    margin-bottom:15px;
+    color:#333;
+}
+
+.feature-single-item p{
+    font-size:15px;
+    color:#555;
+    margin-bottom:10px;
+    line-height:1.7;
+}
+
+.feature-btn-box .read-more{
+    text-decoration:none;
+    color:#ff5e14;
+    font-weight:600;
+    transition:0.3s;
+    cursor:pointer;
+    display:inline-block;
+}
+
+.feature-btn-box .read-more:hover{
+    color:#e04b0f;
+}
+
+.extra-content{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height 0.5s ease, opacity 0.5s ease;
+    opacity:0;
+    margin-top:10px;
+    text-align:center;
+    color:#444;
+    font-size:14px;
+}
+
+.feature-single-item.expanded .extra-content{
+    max-height:500px;
+    opacity:1;
+}
+/* ==================================================
+   RESPONSIVE DESIGN
+================================================== */
+
+/* Large Desktop Screens */
+@media (min-width: 1400px) {
+
+    .feature-section {
+        padding: 120px 0;
+    }
+
+    .feature-single-item {
+        padding: 40px 30px;
+    }
+
+    .feature-single-item h3 {
+        font-size: 26px;
+    }
+
+    .feature-single-item p {
+        font-size: 17px;
+        line-height: 1.9;
+    }
+
+    .feature-single-item img {
+        width: 75px;
+    }
+}
+
+
+/* Laptop Screens */
+@media (max-width: 1200px) {
+
+    .feature-section {
+        padding: 90px 0;
+    }
+
+    .feature-single-item {
+        padding: 28px 20px;
+    }
+
+    .feature-single-item h3 {
+        font-size: 22px;
+    }
+
+    .feature-single-item p {
+        font-size: 15px;
+    }
+}
+
+
+/* Notebook / Small Laptop */
+@media (max-width: 992px) {
+
+    .feature-section {
+        padding: 70px 0;
+    }
+
+    .feature-single-item {
+        margin-bottom: 25px;
+        padding: 25px 18px;
+    }
+
+    .feature-single-item img {
+        width: 55px;
+    }
+
+    .feature-single-item h3 {
+        font-size: 20px;
+    }
+
+    .feature-single-item p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+}
+
+
+/* Tablet Devices */
+@media (max-width: 768px) {
+
+    .feature-section {
+        padding: 60px 0;
+    }
+
+    .feature-single-item {
+        padding: 25px 20px;
+        border-radius: 10px;
+    }
+
+    .feature-single-item img {
+        width: 50px;
+        margin-bottom: 15px;
+    }
+
+    .feature-single-item h3 {
+        font-size: 19px;
+        margin-bottom: 12px;
+    }
+
+    .feature-single-item p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+     .feature-section .row {
+        row-gap: 20px;
+    }
+}
+
+
+/* Mobile Devices */
+@media (max-width: 576px) {
+
+    .feature-section {
+        padding: 50px 15px;
+    }
+
+    .feature-single-item {
+        padding: 22px 15px;
+        margin-bottom: 20px;
+    }
+
+    .feature-single-item img {
+        width: 45px;
+    }
+
+    .feature-single-item h3 {
+        font-size: 18px;
+    }
+
+    .feature-single-item p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .feature-btn-box .read-more {
+        font-size: 14px;
+    }
+     .feature-section .row {
+        row-gap: 20px;
+    }
+}
+.feature-section .row{
+    display:flex;
+    flex-wrap:wrap;
+}
+
+.feature-section .col-lg-4{
+    display:flex;
+}
+
+.feature-single-item{
+    width:100%;
+}
